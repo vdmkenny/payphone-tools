@@ -75,6 +75,7 @@ class Telephone(v51.Port):
                 t.to("talking")
             self.peer.answered()
         elif not off:
+            self.polarity(False)
             self.clear()
             self.disconnect()
 
@@ -94,7 +95,8 @@ class Telephone(v51.Port):
                 peer.to("idle")
                 peer.disconnect()
             else:
-                peer.polarity(False)
+                # the polarity stays until this end clears as well: a payphone
+                # counts each return as a metering pulse
                 peer.to("ended", "busy")
 
     def released(self):
