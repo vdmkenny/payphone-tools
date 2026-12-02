@@ -9,6 +9,7 @@ else. No ROMs are included.
 | `ata.py` | connects one emulated telephone to SIP, a PBX or another `ata.py` |
 | `v51.py` | the exchange side of a V5.1 interface (ETS 300 324-1), used by both |
 | `csa.py` | management centre of the Icatel TPCI |
+| [`eurit/`](eurit/README.md) | ISDN exchange and device tests for the Ascom Eurit 30 |
 
 ## Calls between two telephones
 
